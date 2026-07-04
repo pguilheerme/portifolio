@@ -1,4 +1,4 @@
-import { techCategories } from "@/constants/TechCategories";
+import { techCategories } from "@/constants/techCategories";
 import { i18n, type Lang } from "@/translations/i18n";
 import { useState } from "react";
 import { SectionLabel } from "./Sections/SectionLabel";
